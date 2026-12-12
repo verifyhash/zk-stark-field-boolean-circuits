@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these ZK-STARK prime-field Boolean circuits, please cite this release."
+title: "ZK-STARK Prime-Field Zero-NOT Boolean Circuits (20 Circuits: Mersenne-31 AD=14, BabyBear, KoalaBear, Goldilocks AD=28)"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/zk-stark-field-boolean-circuits"

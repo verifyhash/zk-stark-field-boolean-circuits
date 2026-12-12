@@ -1,0 +1,24 @@
+{
+  "title": "ZK-STARK Prime-Field Zero-NOT Boolean Circuits (20 Circuits: Mersenne-31 AD=14, BabyBear, KoalaBear, Goldilocks AD=28)",
+  "upload_type": "software",
+  "description": "<p>Twenty verified zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR, XNOR} for the four flagship ZK-STARK prime fields: Mersenne-31 (p = 2^31 - 1: ModAdd/Sub 91A / AD=7, ModSqr 1,104A / AD=13, ModMul 1,825A / AD=14, GD=40), BabyBear (p = 2^31 - 2^27 + 1: ModAdd 92A / AD=7, ModMul 2,097A / AD=29), KoalaBear (p = 2^31 - 2^24 + 1: ModAdd 92A / AD=7, ModMul 2,052A / AD=28), and Goldilocks (p = 2^64 - 2^32 + 1: ModAdd 191A / AD=9, ModMul 6,220A / AD=28, GD=65).</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "ZK-STARK",
+    "Mersenne-31",
+    "BabyBear",
+    "KoalaBear",
+    "Goldilocks",
+    "Solinas prime",
+    "Boolean circuit",
+    "AND-depth",
+    "MPC",
+    "FHE"
+  ],
+  "version": "1.0.0"
+}
